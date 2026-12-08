@@ -1,3 +1,8 @@
+html, body {
+  height: 100%;
+  overflow: hidden; /* bloqueia a rolagem vertical e horizontal na janela */
+}
+
 * {
   margin: 0;
   padding: 0;
